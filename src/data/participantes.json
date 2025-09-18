@@ -1,0 +1,19 @@
+[
+  {
+    "Id": 1001,
+    "Nome": "Maurício Costa Pires",
+    "Email": "maauriciopiress@gmail.com",
+    "Nome no Crache": "Maurício Pires",
+    "Numero de Associado": "311111-1",
+    "Numero IEEE": "99999999",
+    "Instituicao": "UFRN",
+    "Anuidade SBrT": "Quitado",
+    "Status da Inscricao": "Inscrito",
+    "Valor da Inscricao": 1150,
+    "Valor Pago": 1150,
+    "Tipo de Pagamento": "MercadoPago (0001 - Confirmado)",
+    "Modalidade de Inscricao": "Profissionais N�o Associados � SBrT ou IEEE ComSoc (1)",
+    "Artigos Relacionados": "1000000000 (Completo)",
+    "Minicursos Selecionados": "(Manhã) Treinando modelos neurais de TTS na prática; (Tarde) Cell-free massive MIMO networks"
+  }
+]
